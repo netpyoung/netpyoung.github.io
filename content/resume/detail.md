@@ -233,8 +233,8 @@ title = "resume"
 
 
 [lostinstars.link]: https://youtu.be/zaUb5cVU1nU
-[lostinstars.jpg]: {{ site.Paths.resources }}/pic/lostinstars.png
+[lostinstars.jpg]: {{ config.extra.paths.resources }}/pic/lostinstars.png
 [devilmaker.link]: http://www.palmple.com/devilmaker/movie
-[devilmaker.jpg]: {{ site.Paths.resources }}/pic/devilmaker.jpg
+[devilmaker.jpg]: {{ config.extra.paths.resources }}/pic/devilmaker.jpg
 [carte.link]: https://www.youtube.com/watch?v=4NicQp58-kE
-[carte.jpg]: {{ site.Paths.resources }}/pic/carte.jpg
+[carte.jpg]: {{ config.extra.paths.resources }}/pic/carte.jpg

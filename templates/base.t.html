@@ -22,7 +22,7 @@
 			window.dataLayer = window.dataLayer || [];
 			function gtag(){dataLayer.push(arguments);}
 			gtag('js', new Date());
-			
+
 			gtag('config', '{{ config.extra.author._googleAnalyticsTagId }}');
 		</script>
 		<!-- #endregion: Google tag (gtag.js) -->
@@ -55,23 +55,23 @@
 
 				<div id="navbarExampleTransparentExample" class="navbar-menu">
 					<div class="navbar-start">
-						<a class="navbar-item {%if current_path %}{% if current_path is containing ('/overview/') %}has-background-grey-lighter{% endif %}{% endif %}" href="{{ config.extra.paths.overview }}">
+						<a class="navbar-item {%if current_path %}{% if current_path is containing(pat='/overview/') %}has-background-grey-lighter{% endif %}{% endif %}" href="{{ config.extra.paths.overview }}">
 							<i class="fa-solid fa fa-street-view"></i>
 						</a>
-						<a class="navbar-item {%if current_path %}{% if current_path is containing ('/company_project/') %}has-background-grey-lighter{% endif %}{% endif %}" href="{{ config.extra.paths.company_project }}">
+						<a class="navbar-item {%if current_path %}{% if current_path is containing(pat='/company_project/') %}has-background-grey-lighter{% endif %}{% endif %}" href="{{ config.extra.paths.company_project }}">
 							<i class="fa-solid fa fa-building"></i>
 						</a>
-						<a class="navbar-item {%if current_path %}{% if current_path is containing('/blog/') %}has-background-grey-lighter{% endif %}{% endif %}" href="{{ config.extra.paths.blog }}">
+						<a class="navbar-item {%if current_path %}{% if current_path is containing(pat='/blog/') %}has-background-grey-lighter{% endif %}{% endif %}" href="{{ config.extra.paths.blog }}">
 							<i class="fa-solid fa-mug-saucer"></i>
 						</a>
-						<!-- <a class="navbar-item {%if current_path %}{% if current_path is containing ('/study/') %}has-background-grey-lighter{% endif %}{% endif %}"
+						<!-- <a class="navbar-item {%if current_path %}{% if current_path is containing(pat='/study/') %}has-background-grey-lighter{% endif %}{% endif %}"
             href="{{ config.extra.paths.study }}">
             <i class="fa-solid fa-pen-to-square"></i>
           </a> -->
-						<a class="navbar-item {%if current_path %}{% if current_path is containing('/external/') %}has-background-grey-lighter{% endif %}{% endif %}" href="{{ config.extra.paths.external }}">
+						<a class="navbar-item {%if current_path %}{% if current_path is containing(pat='/external/') %}has-background-grey-lighter{% endif %}{% endif %}" href="{{ config.extra.paths.external }}">
 							<i class="fa-solid fa-external-link-alt"></i>
 						</a>
-						<a class="navbar-item {%if current_path %}{% if current_path is containing ('/diary/') %}has-background-grey-lighter{% endif %}{% endif %}" href="{{ config.extra.paths.diary }}">
+						<a class="navbar-item {%if current_path %}{% if current_path is containing(pat='/diary/') %}has-background-grey-lighter{% endif %}{% endif %}" href="{{ config.extra.paths.diary }}">
 							<i class="fa-solid fa-book"></i>
 						</a>
 						<a class="navbar-item" href="{{ config.extra.author.github }}">
